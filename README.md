@@ -60,6 +60,7 @@ Acredito que evolução não acontece apenas acumulando conhecimento, mas coloca
   <img height="45" width="45" alt="Figma" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg">
   <img height="45" width="45" alt="n8n" src="https://cdn.simpleicons.org/n8n/EA4B71">
 </div>
+
 ## 💡 Projetos em destaque
 
 ### 🛍️ Syntax Wear
